@@ -11,10 +11,7 @@ public class Tuning {
     public static Procedure mecanumTuner() {
         return new MecanumTuner();
     }
-    @Tuner
-    public static Procedure twoWheelTuner() {
-        return new TwoWheelTuner();
-    }
+  
 
 
 
